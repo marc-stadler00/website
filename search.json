@@ -172,28 +172,28 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I’m Marc Aurel Stadler, 26, a political scientist from Zürich. TODO one line on your work or studies."
+    "text": "I’m Marc Aurel Stadler, a political scientist from Zürich, Switzerland. I’m currently working as a research assistant in the field of security and public opinion research. On here I combine some of my personal interests: political science, data stories, traveling and video editing.\nThe website is still under construction and will continue to grow."
   },
   {
     "objectID": "about.html#travel",
     "href": "about.html#travel",
     "title": "About",
     "section": "Travel",
-    "text": "Travel\n83 countries so far, goal: all of them. Overland and by rail wherever possible, hostels, supermarket food, no tours. I’d rather spend three weeks in one country than tick off five.\nThe guides are practical and honest: routes, real costs (I track every franc I spend), border crossings, visas and safety for less-visited places. No sponsored posts, and no recommendations for things I don’t use myself.\nInformation goes out of date. Every guide says when I was there and when I last checked the details. If something has changed, please tell me in the comments."
+    "text": "Travel\n83 countries so far, with many more to go. I’ve started traveling on my own at 18 when I spent 8 months around the Caucasus, Iran, India and Southeast Asia. Since then I continue to travel whenever I get some free time from work.\nOn this page you can find travel blogs on trips I have done with practical information for fellow budget travelers and backpackers like my budgets, itineraries and more. I am also working on adding country overviews.\nInformation goes out of date. Every guide says when I was there and when I last checked the details."
   },
   {
     "objectID": "about.html#data-stories",
     "href": "about.html#data-stories",
     "title": "About",
     "section": "Data stories",
-    "text": "Data stories\nTODO Two lines: what you work on, which questions interest you, and that the R code is always included."
+    "text": "Data stories\nThis section is still under construction."
   },
   {
     "objectID": "about.html#elsewhere",
     "href": "about.html#elsewhere",
     "title": "About",
     "section": "Elsewhere",
-    "text": "Elsewhere\nNomadMania  · YouTube  · GitHub  · Email: TODO (your kSuite address)"
+    "text": "Elsewhere\nNomadMania · Email: hello@marcaurelstadler.ch"
   },
   {
     "objectID": "data/example-story/index.html",
@@ -235,7 +235,7 @@
     "href": "index.html",
     "title": "Marc Aurel Stadler",
     "section": "",
-    "text": "I’m a political scientist from Zürich and an avid traveler: 83 countries so far, with the goal to visited all 197 countries eventually. Here you can find travel blogs from my trips and data stories on Swiss politics."
+    "text": "I’m a political scientist from Switzerland and an avid traveler: 83 countries so far, with the goal to visited all 197 countries. Here you can find travel blogs from my trips and data stories on Switzerland and beyond."
   },
   {
     "objectID": "index.html#latest-from-travel",
