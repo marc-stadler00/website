@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Marc Aurel Stadler</title>
+<link>https://marcaurelstadler.ch/travel/guides/</link>
+<atom:link href="https://marcaurelstadler.ch/travel/guides/index.xml" rel="self" type="application/rss+xml"/>
+<description>Overland travel guides with real costs, and data stories about politics, mostly Swiss.</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Wed, 09 Dec 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>Example guide: delete me once your first real guide is up</title>
+  <link>https://marcaurelstadler.ch/travel/guides/example-guide/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="breadcrumb-line">
+<p><a href="../../../travel/destinations/index.html">Destinations</a> › <a href="../../../travel/destinations/index.html#east-africa">East Africa</a> › <a href="../../../travel/destinations/uganda/index.html">Uganda</a></p>
+</div>
+<div class="last-checked">
+<p>I travelled here in <strong>TODO Month Year</strong>. Prices and border info last checked <strong>TODO Month Year</strong>.</p>
+</div>
+<div class="quick-facts callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Quick facts
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Trip</strong></td>
+<td>TODO e.g.&nbsp;14 days, March 2026</td>
+</tr>
+<tr class="even">
+<td><strong>Total cost</strong></td>
+<td>US$180 (US$45.0 per day, excluding flights)</td>
+</tr>
+<tr class="odd">
+<td><strong>Visa</strong></td>
+<td>TODO type, price, how long it took</td>
+</tr>
+<tr class="even">
+<td><strong>Route</strong></td>
+<td>TODO A → B → C</td>
+</tr>
+<tr class="odd">
+<td><strong>Got around by</strong></td>
+<td>TODO bus, shared taxi, train</td>
+</tr>
+<tr class="even">
+<td><strong>Currency &amp; cash</strong></td>
+<td>TODO ATMs? Cards accepted? Best currency to bring</td>
+</tr>
+<tr class="odd">
+<td><strong>SIM</strong></td>
+<td>TODO provider, price, coverage</td>
+</tr>
+<tr class="even">
+<td><strong>Would I go back?</strong></td>
+<td>TODO yes/no + one line why</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>TODO Two or three sentences: who this guide is for and the one thing that surprised you most.</p>
+<section id="my-route" class="level2">
+<h2 class="anchored" data-anchor-id="my-route">My route</h2>
+<p>TODO Short overview, then the legs. Add a map later (R/leaflet or a screenshot).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 10%">
+<col style="width: 12%">
+<col style="width: 15%">
+<col style="width: 30%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>From</th>
+<th>To</th>
+<th>How</th>
+<th>Time</th>
+<th style="text-align: right;">Cost (US$)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TODO</td>
+<td>TODO</td>
+<td>Bus</td>
+<td>5 h</td>
+<td style="text-align: right;">8</td>
+<td>Where it leaves from, how to buy a ticket</td>
+</tr>
+<tr class="even">
+<td>TODO</td>
+<td>TODO</td>
+<td>Shared taxi</td>
+<td>2 h</td>
+<td style="text-align: right;">4</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="visa-and-border-crossing" class="level2">
+<h2 class="anchored" data-anchor-id="visa-and-border-crossing">Visa and border crossing</h2>
+<p><strong>Visa:</strong> TODO what you applied for, where, cost, documents, how long it took.</p>
+<p><strong>Crossing at TODO border post (TODO date):</strong></p>
+<ol type="1">
+<li><strong>Getting there:</strong> TODO transport to the border, time, cost.</li>
+<li><strong>Exit side:</strong> TODO procedure, queue, any fees (official or not).</li>
+<li><strong>Between the posts:</strong> TODO walk/minibus, distance.</li>
+<li><strong>Entry side:</strong> TODO checks, questions asked, stamp or e-visa printout.</li>
+<li><strong>After the border:</strong> TODO money changers (rate you got vs official), onward transport.</li>
+</ol>
+<p>Total time at the border: TODO.</p>
+</section>
+<section id="getting-around" class="level2">
+<h2 class="anchored" data-anchor-id="getting-around">Getting around</h2>
+<p>TODO Transport types, how to find them, typical prices, apps that worked (or didn’t).</p>
+</section>
+<section id="where-i-stayed" class="level2">
+<h2 class="anchored" data-anchor-id="where-i-stayed">Where I stayed</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Place</th>
+<th>Where I stayed</th>
+<th>Type</th>
+<th style="text-align: right;">Price/night (US$)</th>
+<th>Would I go back?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TODO</td>
+<td>TODO</td>
+<td>Dorm</td>
+<td style="text-align: right;">10</td>
+<td>Yes, because …</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="what-it-cost" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-cost">What it cost</h2>
+<p>Every expense from my tracking app, flights to and from the country not included.</p>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Category</th>
+<th style="text-align: right;">Total</th>
+<th style="text-align: right;">Per day</th>
+<th style="text-align: right;">Share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Visa &amp; fees</td>
+<td style="text-align: right;">US$50</td>
+<td style="text-align: right;">US$12.5</td>
+<td style="text-align: right;">28%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Activities &amp; entry</td>
+<td style="text-align: right;">US$40</td>
+<td style="text-align: right;">US$10.0</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Accommodation</td>
+<td style="text-align: right;">US$32</td>
+<td style="text-align: right;">US$8.0</td>
+<td style="text-align: right;">18%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Food</td>
+<td style="text-align: right;">US$26</td>
+<td style="text-align: right;">US$6.5</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Transport</td>
+<td style="text-align: right;">US$25</td>
+<td style="text-align: right;">US$6.2</td>
+<td style="text-align: right;">14%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SIM &amp; internet</td>
+<td style="text-align: right;">US$7</td>
+<td style="text-align: right;">US$1.8</td>
+<td style="text-align: right;">4%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;"><strong>US$180</strong></td>
+<td style="text-align: right;"><strong>US$45.0</strong></td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="https://marcaurelstadler.ch/travel/guides/example-guide/index_files/figure-html/cost-chart-1.png" class="img-fluid figure-img" alt="Bar chart of my spending per category on this trip." width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>TODO One or two lines: what was cheap, what was expensive, how to spend less.</p>
+</section>
+<section id="food" class="level2">
+<h2 class="anchored" data-anchor-id="food">Food</h2>
+<p>TODO What you ate, what it cost, supermarket vs local places.</p>
+</section>
+<section id="safety" class="level2">
+<h2 class="anchored" data-anchor-id="safety">Safety</h2>
+<p>TODO Your honest experience: where you felt safe or not, scams, police checks, solo travel, photography rules. Link the official advice you checked (e.g.&nbsp;Swiss FDFA travel advice) and say when.</p>
+</section>
+<section id="mistakes-to-avoid" class="level2">
+<h2 class="anchored" data-anchor-id="mistakes-to-avoid">Mistakes to avoid</h2>
+<ul>
+<li><strong>TODO mistake:</strong> what happened, what to do instead.</li>
+<li><strong>TODO mistake:</strong></li>
+</ul>
+</section>
+<section id="video" class="level2">
+<h2 class="anchored" data-anchor-id="video">Video</h2>
+<p>TODO Embed your YouTube video here with the video shortcode (see README, “Embed a YouTube video”).</p>
+</section>
+<section id="if-i-went-again" class="level2">
+<h2 class="anchored" data-anchor-id="if-i-went-again">If I went again</h2>
+<p>TODO The 3 to 5 things you’d do differently, or a short checklist.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>Uganda</category>
+  <category>East Africa</category>
+  <category>Guide</category>
+  <guid>https://marcaurelstadler.ch/travel/guides/example-guide/</guid>
+  <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

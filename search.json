@@ -1,0 +1,317 @@
+[
+  {
+    "objectID": "travel/trips/index.html",
+    "href": "travel/trips/index.html",
+    "title": "Trip reports",
+    "section": "",
+    "text": "Example trip report: delete me\n\n\n\nExample\n\nTrip report\n\n\n\nShows the trip report layout.\n\n\n\nDec 9, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "travel/index.html",
+    "href": "travel/index.html",
+    "title": "Travel",
+    "section": "",
+    "text": "Destinations All guides Trip reports\n83 countries so far, mostly by bus, train and shared taxi, sleeping in hostels and eating from supermarkets. Here I write down what I wish I had known before: how to get there, what it really costs, and how the border crossing actually works."
+  },
+  {
+    "objectID": "travel/index.html#where-ive-been",
+    "href": "travel/index.html#where-ive-been",
+    "title": "Travel",
+    "section": "Where I’ve been",
+    "text": "Where I’ve been\nDark countries have guides: click one, or browse all destinations by region.\nArmenia (visited, no post yet)Switzerland (visited, no post yet)Egypt (visited, no post yet)Iran (visited, no post yet)Iraq (visited, no post yet)Russia (visited, no post yet)Uganda: read moreUkraine (visited, no post yet) Click to read  Visited, no post yet"
+  },
+  {
+    "objectID": "travel/index.html#latest-guides",
+    "href": "travel/index.html#latest-guides",
+    "title": "Travel",
+    "section": "Latest guides",
+    "text": "Latest guides\n\n\n\n\n\n\n\n\nExample guide: delete me once your first real guide is up\n\n\n\nUganda\n\nEast Africa\n\nGuide\n\n\n\nShows what the guide template looks like with sample cost data.\n\n\n\nDec 10, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "travel/index.html#trip-reports",
+    "href": "travel/index.html#trip-reports",
+    "title": "Travel",
+    "section": "Trip reports",
+    "text": "Trip reports\n\n\n\n\n\n\n\n\n\n\nExample trip report: delete me\n\n\n\nShows the trip report layout.\n\n\n\n\n\n\nDec 9, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html",
+    "href": "travel/guides/example-guide/index.html",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "",
+    "text": "Destinations › East Africa › Uganda\nTODO Two or three sentences: who this guide is for and the one thing that surprised you most."
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#my-route",
+    "href": "travel/guides/example-guide/index.html#my-route",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "My route",
+    "text": "My route\nTODO Short overview, then the legs. Add a map later (R/leaflet or a screenshot).\n\n\n\n\n\n\n\n\n\n\n\nFrom\nTo\nHow\nTime\nCost (US$)\nNotes\n\n\n\n\nTODO\nTODO\nBus\n5 h\n8\nWhere it leaves from, how to buy a ticket\n\n\nTODO\nTODO\nShared taxi\n2 h\n4"
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#visa-and-border-crossing",
+    "href": "travel/guides/example-guide/index.html#visa-and-border-crossing",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "Visa and border crossing",
+    "text": "Visa and border crossing\nVisa: TODO what you applied for, where, cost, documents, how long it took.\nCrossing at TODO border post (TODO date):\n\nGetting there: TODO transport to the border, time, cost.\nExit side: TODO procedure, queue, any fees (official or not).\nBetween the posts: TODO walk/minibus, distance.\nEntry side: TODO checks, questions asked, stamp or e-visa printout.\nAfter the border: TODO money changers (rate you got vs official), onward transport.\n\nTotal time at the border: TODO."
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#getting-around",
+    "href": "travel/guides/example-guide/index.html#getting-around",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "Getting around",
+    "text": "Getting around\nTODO Transport types, how to find them, typical prices, apps that worked (or didn’t)."
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#where-i-stayed",
+    "href": "travel/guides/example-guide/index.html#where-i-stayed",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "Where I stayed",
+    "text": "Where I stayed\n\n\n\nPlace\nWhere I stayed\nType\nPrice/night (US$)\nWould I go back?\n\n\n\n\nTODO\nTODO\nDorm\n10\nYes, because …"
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#what-it-cost",
+    "href": "travel/guides/example-guide/index.html#what-it-cost",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "What it cost",
+    "text": "What it cost\nEvery expense from my tracking app, flights to and from the country not included.\n\n\n\n\n\nCategory\nTotal\nPer day\nShare\n\n\n\n\nVisa & fees\nUS$50\nUS$12.5\n28%\n\n\nActivities & entry\nUS$40\nUS$10.0\n22%\n\n\nAccommodation\nUS$32\nUS$8.0\n18%\n\n\nFood\nUS$26\nUS$6.5\n14%\n\n\nTransport\nUS$25\nUS$6.2\n14%\n\n\nSIM & internet\nUS$7\nUS$1.8\n4%\n\n\nTotal\nUS$180\nUS$45.0\n100%\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTODO One or two lines: what was cheap, what was expensive, how to spend less."
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#food",
+    "href": "travel/guides/example-guide/index.html#food",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "Food",
+    "text": "Food\nTODO What you ate, what it cost, supermarket vs local places."
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#safety",
+    "href": "travel/guides/example-guide/index.html#safety",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "Safety",
+    "text": "Safety\nTODO Your honest experience: where you felt safe or not, scams, police checks, solo travel, photography rules. Link the official advice you checked (e.g. Swiss FDFA travel advice) and say when."
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#mistakes-to-avoid",
+    "href": "travel/guides/example-guide/index.html#mistakes-to-avoid",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "Mistakes to avoid",
+    "text": "Mistakes to avoid\n\nTODO mistake: what happened, what to do instead.\nTODO mistake:"
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#video",
+    "href": "travel/guides/example-guide/index.html#video",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "Video",
+    "text": "Video\nTODO Embed your YouTube video here with the video shortcode (see README, “Embed a YouTube video”)."
+  },
+  {
+    "objectID": "travel/guides/example-guide/index.html#if-i-went-again",
+    "href": "travel/guides/example-guide/index.html#if-i-went-again",
+    "title": "Example guide: delete me once your first real guide is up",
+    "section": "If I went again",
+    "text": "If I went again\nTODO The 3 to 5 things you’d do differently, or a short checklist."
+  },
+  {
+    "objectID": "travel/destinations/index.html",
+    "href": "travel/destinations/index.html",
+    "title": "Destinations",
+    "section": "",
+    "text": "8 countries so far, 1 with their own page."
+  },
+  {
+    "objectID": "travel/destinations/index.html#caucasus",
+    "href": "travel/destinations/index.html#caucasus",
+    "title": "Destinations",
+    "section": "Caucasus",
+    "text": "Caucasus\nArmenia"
+  },
+  {
+    "objectID": "travel/destinations/index.html#east-africa",
+    "href": "travel/destinations/index.html#east-africa",
+    "title": "Destinations",
+    "section": "East Africa",
+    "text": "East Africa\nTODO One or two sentences in your voice about travelling this region overland.\nUganda →"
+  },
+  {
+    "objectID": "travel/destinations/index.html#eastern-europe",
+    "href": "travel/destinations/index.html#eastern-europe",
+    "title": "Destinations",
+    "section": "Eastern Europe",
+    "text": "Eastern Europe\nRussia Ukraine"
+  },
+  {
+    "objectID": "travel/destinations/index.html#middle-east",
+    "href": "travel/destinations/index.html#middle-east",
+    "title": "Destinations",
+    "section": "Middle East",
+    "text": "Middle East\nIran Iraq"
+  },
+  {
+    "objectID": "travel/destinations/index.html#north-africa",
+    "href": "travel/destinations/index.html#north-africa",
+    "title": "Destinations",
+    "section": "North Africa",
+    "text": "North Africa\nEgypt"
+  },
+  {
+    "objectID": "travel/destinations/index.html#western-europe",
+    "href": "travel/destinations/index.html#western-europe",
+    "title": "Destinations",
+    "section": "Western Europe",
+    "text": "Western Europe\nSwitzerland"
+  },
+  {
+    "objectID": "data/index.html",
+    "href": "data/index.html",
+    "title": "Data stories",
+    "section": "",
+    "text": "Example data story: fertility and education in Swiss provinces, 1888\n\n\n\nSwitzerland\n\nExample\n\n\n\nA placeholder that shows the data-story layout with an interactive chart. Delete it once your first real story is up.\n\n\n\nDec 10, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m Marc Aurel Stadler, 26, a political scientist from Zürich. TODO one line on your work or studies."
+  },
+  {
+    "objectID": "about.html#travel",
+    "href": "about.html#travel",
+    "title": "About",
+    "section": "Travel",
+    "text": "Travel\n83 countries so far, goal: all of them. Overland and by rail wherever possible, hostels, supermarket food, no tours. I’d rather spend three weeks in one country than tick off five.\nThe guides are practical and honest: routes, real costs (I track every franc I spend), border crossings, visas and safety for less-visited places. No sponsored posts, and no recommendations for things I don’t use myself.\nInformation goes out of date. Every guide says when I was there and when I last checked the details. If something has changed, please tell me in the comments."
+  },
+  {
+    "objectID": "about.html#data-stories",
+    "href": "about.html#data-stories",
+    "title": "About",
+    "section": "Data stories",
+    "text": "Data stories\nTODO Two lines: what you work on, which questions interest you, and that the R code is always included."
+  },
+  {
+    "objectID": "about.html#elsewhere",
+    "href": "about.html#elsewhere",
+    "title": "About",
+    "section": "Elsewhere",
+    "text": "Elsewhere\nNomadMania  · YouTube  · GitHub  · Email: TODO (your kSuite address)"
+  },
+  {
+    "objectID": "data/example-story/index.html",
+    "href": "data/example-story/index.html",
+    "title": "Example data story: fertility and education in Swiss provinces, 1888",
+    "section": "",
+    "text": "In 1888, French-speaking Swiss provinces where more young men had education beyond primary school had markedly lower fertility. This page only exists to show the layout: lead, data, an interactive chart, caveats and method notes, with the R code folded under each chart."
+  },
+  {
+    "objectID": "data/example-story/index.html#the-data",
+    "href": "data/example-story/index.html#the-data",
+    "title": "Example data story: fertility and education in Swiss provinces, 1888",
+    "section": "The data",
+    "text": "The data\nR’s built-in swiss dataset: 47 French-speaking provinces around 1888, from Mosteller and Tukey (1977). One row per province; all variables are percentages, fertility is a standardised index.\n\n\nShow the R code\nd &lt;- swiss |&gt;\n  tibble::rownames_to_column(\"province\") |&gt;\n  mutate(majority = if_else(Catholic &gt; 50, \"Mostly Catholic\", \"Mostly Protestant\"))"
+  },
+  {
+    "objectID": "data/example-story/index.html#what-it-shows",
+    "href": "data/example-story/index.html#what-it-shows",
+    "title": "Example data story: fertility and education in Swiss provinces, 1888",
+    "section": "What it shows",
+    "text": "What it shows\nEach dot is a province. Hover to see which one. Fertility falls as education rises, and at the same level of education, mostly Catholic provinces score about 8 points higher on average.\n\n\nShow the R code\np &lt;- ggplot(d, aes(Education, Fertility, colour = majority,\n                   text = paste0(province, \"&lt;br&gt;Education: \", Education,\n                                 \"%&lt;br&gt;Fertility index: \", Fertility))) +\n  geom_point(size = 2.5, alpha = 0.85) +\n  scale_colour_manual(values = c(\"Mostly Catholic\" = \"#d9822b\",\n                                 \"Mostly Protestant\" = \"#1f5f5b\"), name = NULL) +\n  labs(x = \"Men with education beyond primary school (%)\",\n       y = \"Fertility index\") +\n  theme_minimal(base_size = 13)\n\nggplotly(p, tooltip = \"text\") |&gt;\n  layout(legend = list(orientation = \"h\", y = -0.2)) |&gt;\n  config(displayModeBar = FALSE)"
+  },
+  {
+    "objectID": "data/example-story/index.html#what-it-doesnt-show",
+    "href": "data/example-story/index.html#what-it-doesnt-show",
+    "title": "Example data story: fertility and education in Swiss provinces, 1888",
+    "section": "What it doesn’t show",
+    "text": "What it doesn’t show\nProvinces, not people: this says nothing about individual families (ecological fallacy). And 47 provinces in one language region are not Switzerland."
+  },
+  {
+    "objectID": "data/example-story/index.html#method-notes",
+    "href": "data/example-story/index.html#method-notes",
+    "title": "Example data story: fertility and education in Swiss provinces, 1888",
+    "section": "Method notes",
+    "text": "Method notes\nNone needed for a scatter plot. In a real story, this is where models, weights and exclusions go."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Marc Aurel Stadler",
+    "section": "",
+    "text": "TODO Two or three sentences in your voice. For example: I’m a political scientist from Zürich and a slow, overland traveller: 83 countries so far, most of them by bus and train. Here I write practical travel guides with real costs, and data stories about politics, mostly Swiss."
+  },
+  {
+    "objectID": "index.html#latest-from-travel",
+    "href": "index.html#latest-from-travel",
+    "title": "Marc Aurel Stadler",
+    "section": "Latest from Travel",
+    "text": "Latest from Travel\n\n\n\n\n\n\n\n\nExample guide: delete me once your first real guide is up\n\n\nShows what the guide template looks like with sample cost data.\n\n\n\nDec 10, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#latest-data-stories",
+    "href": "index.html#latest-data-stories",
+    "title": "Marc Aurel Stadler",
+    "section": "Latest data stories",
+    "text": "Latest data stories\n\n\n\n\n\n\n\n\nExample data story: fertility and education in Swiss provinces, 1888\n\n\nA placeholder that shows the data-story layout with an interactive chart. Delete it once your first real story is up.\n\n\n\nDec 10, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "travel/destinations/uganda/index.html",
+    "href": "travel/destinations/uganda/index.html",
+    "title": "Uganda",
+    "section": "",
+    "text": "TODO Two or three sentences in your voice: what it’s like to travel here, who it suits, and one thing that surprised you.\nI spent US$45 per day on average over 4 days here (everything except flights in and out).\n← All destinations"
+  },
+  {
+    "objectID": "travel/destinations/uganda/index.html#everything-ive-written-about-uganda",
+    "href": "travel/destinations/uganda/index.html#everything-ive-written-about-uganda",
+    "title": "Uganda",
+    "section": "Everything I’ve written about Uganda",
+    "text": "Everything I’ve written about Uganda"
+  },
+  {
+    "objectID": "travel/guides/index.html",
+    "href": "travel/guides/index.html",
+    "title": "Guides",
+    "section": "",
+    "text": "Example guide: delete me once your first real guide is up\n\n\n\nUganda\n\nEast Africa\n\nGuide\n\n\n\nShows what the guide template looks like with sample cost data.\n\n\n\nDec 10, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "travel/trips/example-trip-report/index.html",
+    "href": "travel/trips/example-trip-report/index.html",
+    "title": "Example trip report: delete me",
+    "section": "",
+    "text": "This trip was in TODO Month Year. It’s a story, not a current guide: prices, visa rules and safety may have changed a lot since.\nTODO Opening: one scene or moment that sums up the trip."
+  },
+  {
+    "objectID": "travel/trips/example-trip-report/index.html#the-route",
+    "href": "travel/trips/example-trip-report/index.html#the-route",
+    "title": "Example trip report: delete me",
+    "section": "The route",
+    "text": "The route\nTODO Where you went, how long, how you got around."
+  },
+  {
+    "objectID": "travel/trips/example-trip-report/index.html#highlights",
+    "href": "travel/trips/example-trip-report/index.html#highlights",
+    "title": "Example trip report: delete me",
+    "section": "Highlights",
+    "text": "Highlights\nTODO 3 to 5 short sections with a photo each."
+  },
+  {
+    "objectID": "travel/trips/example-trip-report/index.html#what-surprised-me",
+    "href": "travel/trips/example-trip-report/index.html#what-surprised-me",
+    "title": "Example trip report: delete me",
+    "section": "What surprised me",
+    "text": "What surprised me\nTODO"
+  },
+  {
+    "objectID": "travel/trips/example-trip-report/index.html#what-it-cost-then",
+    "href": "travel/trips/example-trip-report/index.html#what-it-cost-then",
+    "title": "Example trip report: delete me",
+    "section": "What it cost (then)",
+    "text": "What it cost (then)\nTODO Rough total and per day, and what changed since if you know."
+  },
+  {
+    "objectID": "travel/trips/example-trip-report/index.html#would-i-go-back",
+    "href": "travel/trips/example-trip-report/index.html#would-i-go-back",
+    "title": "Example trip report: delete me",
+    "section": "Would I go back?",
+    "text": "Would I go back?\nTODO"
+  }
+]
