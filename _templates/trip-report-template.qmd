@@ -1,0 +1,34 @@
+---
+# HOW TO USE: copy to travel/trips/<year>-<short-name>/index.qmd (e.g. travel/trips/2019-iran/index.qmd)
+title: "TODO e.g. Iran in 2019: four weeks of hospitality and hitchhiking"
+description: "TODO One sentence for the card and Google."
+date: 2026-12-20
+categories: [TODO Country, TODO Region, Trip report]
+image: cover.jpg
+---
+
+::: {.callout-warning appearance="simple"}
+This trip was in **TODO Month Year**. It's a story, not a current guide: prices, visa rules and safety may have changed a lot since.
+:::
+
+TODO Opening: one scene or moment that sums up the trip.
+
+## The route
+
+TODO Where you went, how long, how you got around.
+
+## Highlights
+
+TODO 3 to 5 short sections with a photo each.
+
+## What surprised me
+
+TODO
+
+## What it cost (then)
+
+TODO Rough total and per day, and what changed since if you know.
+
+## Would I go back?
+
+TODO

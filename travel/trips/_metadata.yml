@@ -1,0 +1,9 @@
+# Settings for every page inside travel/trips/
+title-block-banner: false
+toc: true
+toc-location: right
+# Comments: turn on after README step 7 (giscus). Uncomment and fill in:
+# comments:
+#   giscus:
+#     repo: YOUR-GITHUB-NAME/website
+#     category: "Comments"

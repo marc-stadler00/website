@@ -1,0 +1,13 @@
+/.quarto/
+/_site/
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+# raw, full-size photos stay on your computer, not in the repo
+/photos-raw/
+
+**/*.quarto_ipynb
+.httr-oauth
+.DS_Store
+.quarto

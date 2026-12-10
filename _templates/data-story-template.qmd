@@ -1,0 +1,47 @@
+---
+# HOW TO USE: copy to data/<short-name>/index.qmd (e.g. data/turnout-by-canton/index.qmd).
+# Put the dataset in the same folder (or read it from a URL) and fill in every TODO.
+title: "TODO The finding as a headline, e.g. Turnout is highest where votes are closest"
+description: "TODO One sentence for the card and Google."
+date: 2026-12-20
+categories: [TODO Switzerland, TODO Elections]   # topic tags: Switzerland, Elections, Direct democracy, Parliament, Travel data ...
+image: cover.png            # TODO e.g. save your main chart with ggsave("cover.png")
+---
+
+```{r}
+#| label: setup
+#| include: false
+library(dplyr)
+library(ggplot2)
+library(plotly)
+```
+
+TODO Lead: the question and the answer in two or three sentences. A reader who stops here should know the finding.
+
+## The data
+
+TODO Source with link, what one row is, time span, date you downloaded it.
+
+```{r}
+#| label: data
+# d <- readr::read_csv("TODO-file.csv")
+```
+
+## What it shows
+
+TODO One paragraph per chart: what to look at first.
+
+```{r}
+#| label: main-chart
+#| fig-alt: "TODO describe the chart for screen readers"
+# p <- ggplot(d, aes(x, y, text = label)) + geom_point()
+# ggplotly(p, tooltip = "text")
+```
+
+## What it doesn't show
+
+TODO Caveats: correlation vs cause, missing data, what you'd need to go further.
+
+## Method notes
+
+TODO Short and specific: models, weights, exclusions. Link to papers if relevant.

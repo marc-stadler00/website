@@ -1,0 +1,33 @@
+---
+# HOW TO USE: copy to travel/destinations/<country>/index.qmd (e.g. travel/destinations/armenia/index.qmd),
+# replace every "TODO Country", then set page = armenia for that country in _data/countries.csv
+# so it turns dark and clickable on the map.
+title: "TODO Country"
+subtitle: "TODO Region · visited TODO year"
+description: "TODO One sentence: what this country is like for overland budget travel."
+image: cover.jpg
+title-block-banner: true
+toc: false
+listing:
+  contents:
+    - "../../guides/*/index.qmd"
+    - "../../trips/*/index.qmd"
+  include:
+    categories: "TODO Country"
+  type: grid
+  sort: "date desc"
+  fields: [image, title, description, date]
+---
+
+```{r}
+#| label: setup
+source(here::here("R/destinations.R"))
+```
+
+TODO Two or three sentences in your voice: what it's like to travel here, who it suits, and one thing that surprised you.
+
+`r country_cost_line("TODO Country")`
+
+[← All destinations](../index.qmd)
+
+## Everything I've written about TODO Country

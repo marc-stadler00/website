@@ -1,0 +1,4 @@
+# Destination pages read _data/countries.csv and _data/expenses.csv,
+# so they re-run on every render to pick up new countries and trips.
+execute:
+  freeze: false

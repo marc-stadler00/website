@@ -1,0 +1,46 @@
+---
+title: "Travel"
+subtitle: "Overland, on a budget, to the places most guides skip. Real routes, real costs, real border crossings."
+page-layout: full
+title-block-banner: true
+toc: false
+execute:
+  freeze: false   # the map re-reads _data/countries.csv on every render
+listing:
+  - id: latest-guides
+    contents: "guides/*/index.qmd"
+    sort: "date desc"
+    type: grid
+    max-items: 6
+    fields: [image, title, description, date, categories]
+  - id: latest-trips
+    contents: "trips/*/index.qmd"
+    sort: "date desc"
+    type: default
+    max-items: 4
+---
+
+[Destinations](destinations/index.qmd){.btn .btn-outline-primary} [All guides](guides/index.qmd){.btn .btn-outline-primary} [Trip reports](trips/index.qmd){.btn .btn-outline-primary}
+
+83 countries so far, mostly by bus, train and shared taxi, sleeping in hostels and eating from supermarkets. Here I write down what I wish I had known before: how to get there, what it really costs, and how the border crossing actually works.
+
+## Where I've been
+
+Dark countries have guides: click one, or browse [all destinations by region](destinations/index.qmd).
+
+```{r}
+#| label: map
+#| output: asis
+source(here::here("R/destinations.R"))
+world_map(read_countries(), link_prefix = "destinations/")
+```
+
+## Latest guides
+
+::: {#latest-guides}
+:::
+
+## Trip reports
+
+::: {#latest-trips}
+:::

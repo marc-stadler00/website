@@ -1,0 +1,25 @@
+---
+title: "About"
+toc: false
+---
+
+<!-- TODO: add a photo: save it as images/marc.jpg and remove the comment marks on the next line -->
+<!-- ![](images/marc.jpg){width=260 fig-align="left" fig-alt="Marc Aurel Stadler"} -->
+
+I'm Marc Aurel Stadler, 26, a political scientist from Zürich. TODO one line on your work or studies.
+
+## Travel
+
+**83 countries** so far, goal: all of them. Overland and by rail wherever possible, hostels, supermarket food, no tours. I'd rather spend three weeks in one country than tick off five.
+
+The guides are practical and honest: routes, real costs (I track every franc I spend), border crossings, visas and safety for less-visited places. No sponsored posts, and no recommendations for things I don't use myself.
+
+Information goes out of date. Every guide says when I was there and when I last checked the details. If something has changed, please tell me in the comments.
+
+## Data stories
+
+TODO Two lines: what you work on, which questions interest you, and that the R code is always included.
+
+## Elsewhere
+
+[NomadMania](https://nomadmania.com/) <!-- TODO: your profile --> · [YouTube](https://www.youtube.com/) <!-- TODO --> · [GitHub](https://github.com/) <!-- TODO --> · Email: TODO (your kSuite address)

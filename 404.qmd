@@ -1,0 +1,5 @@
+---
+title: "Page not found"
+toc: false
+---
+That page doesn't exist (or I moved it). Try [Travel](/travel/), [Data stories](/data/) or the search at the top.

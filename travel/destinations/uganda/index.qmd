@@ -1,0 +1,29 @@
+---
+title: "Uganda"
+subtitle: "East Africa · visited 2026"
+description: "TODO One sentence: what this country is like for overland budget travel."
+title-block-banner: true
+toc: false
+listing:
+  contents:
+    - "../../guides/*/index.qmd"
+    - "../../trips/*/index.qmd"
+  include:
+    categories: "Uganda"
+  type: grid
+  sort: "date desc"
+  fields: [image, title, description, date]
+---
+
+```{r}
+#| label: setup
+source(here::here("R/destinations.R"))
+```
+
+TODO Two or three sentences in your voice: what it's like to travel here, who it suits, and one thing that surprised you.
+
+`r country_cost_line("Uganda")`
+
+[← All destinations](../index.qmd)
+
+## Everything I've written about Uganda

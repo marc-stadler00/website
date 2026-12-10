@@ -1,0 +1,32 @@
+---
+title: "Example trip report: delete me"
+description: "Shows the trip report layout."
+date: 2026-12-09
+categories: [Example, Trip report]
+---
+
+::: {.callout-warning appearance="simple"}
+This trip was in **TODO Month Year**. It's a story, not a current guide: prices, visa rules and safety may have changed a lot since.
+:::
+
+TODO Opening: one scene or moment that sums up the trip.
+
+## The route
+
+TODO Where you went, how long, how you got around.
+
+## Highlights
+
+TODO 3 to 5 short sections with a photo each.
+
+## What surprised me
+
+TODO
+
+## What it cost (then)
+
+TODO Rough total and per day, and what changed since if you know.
+
+## Would I go back?
+
+TODO

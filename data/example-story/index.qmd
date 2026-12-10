@@ -1,0 +1,57 @@
+---
+title: "Example data story: fertility and education in Swiss provinces, 1888"
+description: "A placeholder that shows the data-story layout with an interactive chart. Delete it once your first real story is up."
+date: 2026-12-10
+categories: [Switzerland, Example]
+---
+
+```{r}
+#| label: setup
+#| include: false
+library(dplyr)
+library(ggplot2)
+library(plotly)
+```
+
+In 1888, French-speaking Swiss provinces where more young men had education beyond primary school had markedly lower fertility. This page only exists to show the layout: lead, data, an interactive chart, caveats and method notes, with the R code folded under each chart.
+
+## The data
+
+R's built-in `swiss` dataset: 47 French-speaking provinces around 1888, from Mosteller and Tukey (1977). One row per province; all variables are percentages, fertility is a standardised index.
+
+```{r}
+#| label: data
+d <- swiss |>
+  tibble::rownames_to_column("province") |>
+  mutate(majority = if_else(Catholic > 50, "Mostly Catholic", "Mostly Protestant"))
+```
+
+## What it shows
+
+Each dot is a province. Hover to see which one. Fertility falls as education rises, and at the same level of education, mostly Catholic provinces score about 8 points higher on average.
+
+```{r}
+#| label: main-chart
+#| fig-alt: "Scatter plot: provinces with more education have lower fertility; Catholic provinces have higher fertility."
+p <- ggplot(d, aes(Education, Fertility, colour = majority,
+                   text = paste0(province, "<br>Education: ", Education,
+                                 "%<br>Fertility index: ", Fertility))) +
+  geom_point(size = 2.5, alpha = 0.85) +
+  scale_colour_manual(values = c("Mostly Catholic" = "#d9822b",
+                                 "Mostly Protestant" = "#1f5f5b"), name = NULL) +
+  labs(x = "Men with education beyond primary school (%)",
+       y = "Fertility index") +
+  theme_minimal(base_size = 13)
+
+ggplotly(p, tooltip = "text") |>
+  layout(legend = list(orientation = "h", y = -0.2)) |>
+  config(displayModeBar = FALSE)
+```
+
+## What it doesn't show
+
+Provinces, not people: this says nothing about individual families (ecological fallacy). And 47 provinces in one language region are not Switzerland.
+
+## Method notes
+
+None needed for a scatter plot. In a real story, this is where models, weights and exclusions go.

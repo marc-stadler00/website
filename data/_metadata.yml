@@ -1,0 +1,15 @@
+# Settings for every page inside data/
+title-block-banner: false
+toc: true
+toc-location: right
+# Readers see the charts; the R code is folded underneath for anyone who wants it.
+execute:
+  echo: true
+code-fold: true
+code-summary: "Show the R code"
+code-tools: false
+# Comments: same as travel/guides/_metadata.yml once giscus is set up.
+# comments:
+#   giscus:
+#     repo: YOUR-GITHUB-NAME/website
+#     category: "Comments"

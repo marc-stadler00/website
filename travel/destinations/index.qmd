@@ -1,0 +1,28 @@
+---
+title: "Destinations"
+subtitle: "Every country I've been to, by region. Dark countries have guides: click one."
+page-layout: full
+title-block-banner: true
+toc: true
+toc-title: "Regions"
+---
+
+```{r}
+#| label: setup
+source(here::here("R/destinations.R"))
+countries <- read_countries()
+```
+
+**`r nrow(countries)` countries** so far, `r sum(!is.na(countries$page))` with their own page.
+
+```{r}
+#| label: map
+#| output: asis
+world_map(countries, link_prefix = "")
+```
+
+```{r}
+#| label: regions
+#| output: asis
+region_sections(countries)
+```

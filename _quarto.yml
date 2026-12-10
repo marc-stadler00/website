@@ -1,0 +1,56 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME           # tells GitHub Pages to serve the site on marcaurelstadler.ch
+
+execute:
+  freeze: auto      # R code in a post only re-runs when you change that post
+  echo: false       # readers see charts and tables, not code
+  warning: false
+  message: false
+
+website:
+  title: "Marc Aurel Stadler"
+  description: "Overland travel guides with real costs, and data stories about politics, mostly Swiss."
+  site-url: https://marcaurelstadler.ch
+  open-graph: true
+  twitter-card: true
+  search: true
+  navbar:
+    left:
+      - text: Travel
+        menu:
+          - href: travel/index.qmd
+            text: Travel home
+          - href: travel/destinations/index.qmd
+            text: Destinations
+          - href: travel/guides/index.qmd
+            text: Guides
+          - href: travel/trips/index.qmd
+            text: Trip reports
+      - href: data/index.qmd
+        text: Data stories
+      - href: about.qmd
+        text: About
+    right:
+      - icon: youtube
+        href: https://www.youtube.com/   # TODO: your channel
+        aria-label: YouTube
+      - icon: rss
+        href: travel/guides/index.xml
+        aria-label: RSS feed (travel guides)
+  page-footer:
+    left: "© 2026 Marc Aurel Stadler"
+    right: "Built with R and Quarto"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    lang: en
+    toc: true
+    toc-title: "On this page"
+    fig-align: center
+    df-print: kable
+    link-external-newwindow: true

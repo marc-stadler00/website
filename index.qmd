@@ -1,0 +1,47 @@
+---
+title: "Marc Aurel Stadler"
+page-layout: full
+toc: false
+listing:
+  - id: latest-travel
+    contents: "travel/guides/*/index.qmd"
+    sort: "date desc"
+    type: grid
+    max-items: 3
+    fields: [image, title, description, date]
+  - id: latest-data
+    contents: "data/*/index.qmd"
+    sort: "date desc"
+    type: grid
+    max-items: 3
+    fields: [image, title, description, date]
+---
+
+::: {.hero}
+<!-- TODO: add a photo: save it as images/marc.jpg and remove the comment marks on the next line -->
+<!-- ![](images/marc.jpg){.hero-photo fig-alt="Marc Aurel Stadler"} -->
+
+TODO Two or three sentences in your voice. For example: I'm a political scientist from Zürich and a slow, overland traveller: 83 countries so far, most of them by bus and train. Here I write practical travel guides with real costs, and data stories about politics, mostly Swiss.
+:::
+
+::: {.section-cards}
+::: {.section-card}
+### [Travel →](travel/index.qmd)
+Routes, real costs, visas and border crossings for less-visited places. Overland, on a budget, no tours.
+:::
+
+::: {.section-card}
+### [Data stories →](data/index.qmd)
+Political science with data: elections, votes and institutions, mostly Swiss. Interactive charts, code included.
+:::
+:::
+
+## Latest from Travel
+
+::: {#latest-travel}
+:::
+
+## Latest data stories
+
+::: {#latest-data}
+:::

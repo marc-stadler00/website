@@ -1,0 +1,17 @@
+---
+title: "Data stories"
+subtitle: "Political science and data, mostly about Switzerland: elections, votes, institutions. Made in R, with the code one click away."
+page-layout: full
+title-block-banner: true
+toc: false
+comments: false
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: grid
+  categories: true
+  filter-ui: true
+  sort-ui: false
+  feed: true
+  fields: [image, title, description, date, categories]
+---

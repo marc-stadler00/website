@@ -1,0 +1,111 @@
+---
+title: "Example guide: delete me once your first real guide is up"
+description: "Shows what the guide template looks like with sample cost data."
+date: 2026-12-10
+date-modified: 2026-12-10
+categories: [Uganda, East Africa, Guide]
+---
+
+```{r}
+#| label: setup
+source(here::here("R/costs.R"))
+trip  <- "example-trip"     # must match the 'trip' column in _data/expenses.csv
+costs <- read_costs(trip)
+days  <- trip_days(costs)   # or set by hand, e.g. days <- 14
+total <- sum(costs$amount_usd)
+```
+
+::: {.breadcrumb-line}
+[Destinations](../../destinations/index.qmd) › [East Africa](../../destinations/index.qmd#east-africa) › [Uganda](../../destinations/uganda/index.qmd)
+:::
+
+::: {.last-checked}
+I travelled here in **TODO Month Year**. Prices and border info last checked **TODO Month Year**.
+:::
+
+::: {.callout-note appearance="simple" title="Quick facts" .quick-facts}
+|  |  |
+|---|---|
+| **Trip** | TODO e.g. 14 days, March 2026 |
+| **Total cost** | `r fmt_usd(total)` (`r fmt_usd(total / days, 1)` per day, excluding flights) |
+| **Visa** | TODO type, price, how long it took |
+| **Route** | TODO A → B → C |
+| **Got around by** | TODO bus, shared taxi, train |
+| **Currency & cash** | TODO ATMs? Cards accepted? Best currency to bring |
+| **SIM** | TODO provider, price, coverage |
+| **Would I go back?** | TODO yes/no + one line why |
+:::
+
+TODO Two or three sentences: who this guide is for and the one thing that surprised you most.
+
+## My route
+
+TODO Short overview, then the legs. Add a map later (R/leaflet or a screenshot).
+
+| From | To | How | Time | Cost (US$) | Notes |
+|------|----|-----|------|-----------:|-------|
+| TODO | TODO | Bus | 5 h | 8 | Where it leaves from, how to buy a ticket |
+| TODO | TODO | Shared taxi | 2 h | 4 | |
+
+## Visa and border crossing
+
+**Visa:** TODO what you applied for, where, cost, documents, how long it took.
+
+**Crossing at TODO border post (TODO date):**
+
+1. **Getting there:** TODO transport to the border, time, cost.
+2. **Exit side:** TODO procedure, queue, any fees (official or not).
+3. **Between the posts:** TODO walk/minibus, distance.
+4. **Entry side:** TODO checks, questions asked, stamp or e-visa printout.
+5. **After the border:** TODO money changers (rate you got vs official), onward transport.
+
+Total time at the border: TODO.
+
+## Getting around
+
+TODO Transport types, how to find them, typical prices, apps that worked (or didn't).
+
+## Where I stayed
+
+| Place | Where I stayed | Type | Price/night (US$) | Would I go back? |
+|-------|----------------|------|------------------:|------------------|
+| TODO | TODO | Dorm | 10 | Yes, because ... |
+
+## What it cost
+
+Every expense from my tracking app, flights to and from the country not included.
+
+```{r}
+#| label: cost-table
+cost_table(costs, days)
+```
+
+```{r}
+#| label: cost-chart
+#| fig-height: 3.5
+#| fig-alt: "Bar chart of my spending per category on this trip."
+cost_chart(costs, days)
+```
+
+TODO One or two lines: what was cheap, what was expensive, how to spend less.
+
+## Food
+
+TODO What you ate, what it cost, supermarket vs local places.
+
+## Safety
+
+TODO Your honest experience: where you felt safe or not, scams, police checks, solo travel, photography rules. Link the official advice you checked (e.g. Swiss FDFA travel advice) and say when.
+
+## Mistakes to avoid
+
+- **TODO mistake:** what happened, what to do instead.
+- **TODO mistake:**
+
+## Video
+
+TODO Embed your YouTube video here with the video shortcode (see README, "Embed a YouTube video").
+
+## If I went again
+
+TODO The 3 to 5 things you'd do differently, or a short checklist.
