@@ -74,14 +74,77 @@
     "href": "travel/destinations/index.html",
     "title": "Destinations",
     "section": "",
-    "text": "8 countries so far, 0 with their own page."
+    "text": "83 countries so far, 0 with their own page."
+  },
+  {
+    "objectID": "travel/destinations/index.html#western-europe",
+    "href": "travel/destinations/index.html#western-europe",
+    "title": "Destinations",
+    "section": "Western Europe",
+    "text": "Western Europe\nAustria Belgium France Germany Ireland Liechtenstein Luxembourg Monaco Netherlands Switzerland United Kingdom"
+  },
+  {
+    "objectID": "travel/destinations/index.html#southern-europe",
+    "href": "travel/destinations/index.html#southern-europe",
+    "title": "Destinations",
+    "section": "Southern Europe",
+    "text": "Southern Europe\nAndorra Greece Italy Malta Portugal San Marino Spain Vatican City"
+  },
+  {
+    "objectID": "travel/destinations/index.html#northern-europe",
+    "href": "travel/destinations/index.html#northern-europe",
+    "title": "Destinations",
+    "section": "Northern Europe",
+    "text": "Northern Europe\nDenmark Estonia Finland Iceland Latvia Lithuania Norway Sweden"
+  },
+  {
+    "objectID": "travel/destinations/index.html#central-europe",
+    "href": "travel/destinations/index.html#central-europe",
+    "title": "Destinations",
+    "section": "Central Europe",
+    "text": "Central Europe\nCzech Republic Hungary Poland Slovakia Slovenia"
+  },
+  {
+    "objectID": "travel/destinations/index.html#balkans",
+    "href": "travel/destinations/index.html#balkans",
+    "title": "Destinations",
+    "section": "Balkans",
+    "text": "Balkans\nAlbania Bosnia and Herzegovina Bulgaria Croatia Kosovo Montenegro North Macedonia Romania Serbia"
+  },
+  {
+    "objectID": "travel/destinations/index.html#eastern-europe",
+    "href": "travel/destinations/index.html#eastern-europe",
+    "title": "Destinations",
+    "section": "Eastern Europe",
+    "text": "Eastern Europe\nMoldova Russia Ukraine"
   },
   {
     "objectID": "travel/destinations/index.html#caucasus",
     "href": "travel/destinations/index.html#caucasus",
     "title": "Destinations",
     "section": "Caucasus",
-    "text": "Caucasus\nArmenia"
+    "text": "Caucasus\nArmenia Azerbaijan Georgia"
+  },
+  {
+    "objectID": "travel/destinations/index.html#middle-east",
+    "href": "travel/destinations/index.html#middle-east",
+    "title": "Destinations",
+    "section": "Middle East",
+    "text": "Middle East\nIran Iraq Israel Jordan Oman Turkey"
+  },
+  {
+    "objectID": "travel/destinations/index.html#north-africa",
+    "href": "travel/destinations/index.html#north-africa",
+    "title": "Destinations",
+    "section": "North Africa",
+    "text": "North Africa\nEgypt Morocco Tunisia"
+  },
+  {
+    "objectID": "travel/destinations/index.html#west-africa",
+    "href": "travel/destinations/index.html#west-africa",
+    "title": "Destinations",
+    "section": "West Africa",
+    "text": "West Africa\nCabo Verde Gambia Senegal"
   },
   {
     "objectID": "travel/destinations/index.html#east-africa",
@@ -91,32 +154,46 @@
     "text": "East Africa\nTODO One or two sentences in your voice about travelling this region overland.\nUganda"
   },
   {
-    "objectID": "travel/destinations/index.html#eastern-europe",
-    "href": "travel/destinations/index.html#eastern-europe",
+    "objectID": "travel/destinations/index.html#central-asia",
+    "href": "travel/destinations/index.html#central-asia",
     "title": "Destinations",
-    "section": "Eastern Europe",
-    "text": "Eastern Europe\nRussia Ukraine"
+    "section": "Central Asia",
+    "text": "Central Asia\nKazakhstan Kyrgyzstan Tajikistan Uzbekistan"
   },
   {
-    "objectID": "travel/destinations/index.html#middle-east",
-    "href": "travel/destinations/index.html#middle-east",
+    "objectID": "travel/destinations/index.html#south-asia",
+    "href": "travel/destinations/index.html#south-asia",
     "title": "Destinations",
-    "section": "Middle East",
-    "text": "Middle East\nIran Iraq"
+    "section": "South Asia",
+    "text": "South Asia\nIndia Pakistan"
   },
   {
-    "objectID": "travel/destinations/index.html#north-africa",
-    "href": "travel/destinations/index.html#north-africa",
+    "objectID": "travel/destinations/index.html#east-asia",
+    "href": "travel/destinations/index.html#east-asia",
     "title": "Destinations",
-    "section": "North Africa",
-    "text": "North Africa\nEgypt"
+    "section": "East Asia",
+    "text": "East Asia\nChina Japan South Korea Taiwan"
   },
   {
-    "objectID": "travel/destinations/index.html#western-europe",
-    "href": "travel/destinations/index.html#western-europe",
+    "objectID": "travel/destinations/index.html#southeast-asia",
+    "href": "travel/destinations/index.html#southeast-asia",
     "title": "Destinations",
-    "section": "Western Europe",
-    "text": "Western Europe\nSwitzerland"
+    "section": "Southeast Asia",
+    "text": "Southeast Asia\nCambodia Indonesia Laos Malaysia Philippines Singapore Thailand Vietnam"
+  },
+  {
+    "objectID": "travel/destinations/index.html#north-and-central-america",
+    "href": "travel/destinations/index.html#north-and-central-america",
+    "title": "Destinations",
+    "section": "North and Central America",
+    "text": "North and Central America\nCosta Rica Mexico United States"
+  },
+  {
+    "objectID": "travel/destinations/index.html#south-america",
+    "href": "travel/destinations/index.html#south-america",
+    "title": "Destinations",
+    "section": "South America",
+    "text": "South America\nBrazil Colombia"
   },
   {
     "objectID": "travel/index.html",
@@ -130,7 +207,7 @@
     "href": "travel/index.html#where-ive-been",
     "title": "Travel",
     "section": "Where I’ve been",
-    "text": "Where I’ve been\nDark countries have guides: click one, or browse all destinations by region.\nArmenia (visited, no post yet)Switzerland (visited, no post yet)Egypt (visited, no post yet)Iran (visited, no post yet)Iraq (visited, no post yet)Russia (visited, no post yet)Uganda (visited, no post yet)Ukraine (visited, no post yet) Click to read  Visited, no post yet"
+    "text": "Where I’ve been\nDark countries have guides: click one, or browse all destinations by region.\nAlbania (visited, no post yet)Andorra (visited, no post yet)Armenia (visited, no post yet)Austria (visited, no post yet)Azerbaijan (visited, no post yet)Belgium (visited, no post yet)Bulgaria (visited, no post yet)Bosnia and Herzegovina (visited, no post yet)Brazil (visited, no post yet)Switzerland (visited, no post yet)China (visited, no post yet)Colombia (visited, no post yet)Cabo Verde (visited, no post yet)Costa Rica (visited, no post yet)Czech Republic (visited, no post yet)Germany (visited, no post yet)Denmark (visited, no post yet)Egypt (visited, no post yet)Spain (visited, no post yet)Estonia (visited, no post yet)Finland (visited, no post yet)France (visited, no post yet)United Kingdom (visited, no post yet)Georgia (visited, no post yet)Gambia (visited, no post yet)Greece (visited, no post yet)Croatia (visited, no post yet)Hungary (visited, no post yet)Indonesia (visited, no post yet)India (visited, no post yet)Ireland (visited, no post yet)Iran (visited, no post yet)Iraq (visited, no post yet)Iceland (visited, no post yet)Israel (visited, no post yet)Italy (visited, no post yet)Jordan (visited, no post yet)Japan (visited, no post yet)Kazakhstan (visited, no post yet)Kyrgyzstan (visited, no post yet)Cambodia (visited, no post yet)South Korea (visited, no post yet)Kosovo (visited, no post yet)Laos (visited, no post yet)Liechtenstein (visited, no post yet)Lithuania (visited, no post yet)Luxembourg (visited, no post yet)Latvia (visited, no post yet)Morocco (visited, no post yet)Monaco (visited, no post yet)Moldova (visited, no post yet)Mexico (visited, no post yet)North Macedonia (visited, no post yet)Malta (visited, no post yet)Montenegro (visited, no post yet)Malaysia (visited, no post yet)Netherlands (visited, no post yet)Norway (visited, no post yet)Oman (visited, no post yet)Pakistan (visited, no post yet)Philippines (visited, no post yet)Poland (visited, no post yet)Portugal (visited, no post yet)Romania (visited, no post yet)Russia (visited, no post yet)Senegal (visited, no post yet)Singapore (visited, no post yet)San Marino (visited, no post yet)Serbia (visited, no post yet)Slovakia (visited, no post yet)Slovenia (visited, no post yet)Sweden (visited, no post yet)Thailand (visited, no post yet)Tajikistan (visited, no post yet)Tunisia (visited, no post yet)Turkey (visited, no post yet)Taiwan (visited, no post yet)Uganda (visited, no post yet)Ukraine (visited, no post yet)United States (visited, no post yet)Uzbekistan (visited, no post yet)Vatican City (visited, no post yet)Vietnam (visited, no post yet) Click to read  Visited, no post yet"
   },
   {
     "objectID": "travel/index.html#latest-guides",
