@@ -18,10 +18,9 @@ listing:
 ---
 
 ::: {.hero}
-<!-- TODO: add a photo: save it as images/marc.jpg and remove the comment marks on the next line -->
-<!-- ![](images/marc.jpg){.hero-photo fig-alt="Marc Aurel Stadler"} -->
+![](images/marc.jpg){.hero-photo fig-alt="Marc Aurel Stadler"}
 
-TODO Two or three sentences in your voice. For example: I'm a political scientist from Zürich and a slow, overland traveller: 83 countries so far, most of them by bus and train. Here I write practical travel guides with real costs, and data stories about politics, mostly Swiss.
+I'm a political scientist from Zürich and an avid traveler: 83 countries so far, with the goal to visited all 197 countries eventually. Here you can find travel blogs from my trips and data stories on Swiss politics.
 :::
 
 ::: {.section-cards}

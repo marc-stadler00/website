@@ -3,8 +3,7 @@ title: "About"
 toc: false
 ---
 
-<!-- TODO: add a photo: save it as images/marc.jpg and remove the comment marks on the next line -->
-<!-- ![](images/marc.jpg){width=260 fig-align="left" fig-alt="Marc Aurel Stadler"} -->
+![](images/marc.jpg){width=260 fig-align="left" fig-alt="Marc Aurel Stadler"}
 
 I'm Marc Aurel Stadler, 26, a political scientist from Zürich. TODO one line on your work or studies.
 
