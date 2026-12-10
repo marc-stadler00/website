@@ -8,15 +8,14 @@ suppressPackageStartupMessages({
 # _data/countries.csv columns:
 #   country     English name, e.g. "Uganda"
 #   region      your own travel region, e.g. "East Africa" (becomes a section)
-#   first_visit year, optional
 #   page        folder name of the country page in destinations/, e.g. "uganda";
 #               leave empty if there is no page yet
 read_countries <- function(path = here::here("_data/countries.csv")) {
   readr::read_csv(path, show_col_types = FALSE,
                   col_types = readr::cols(.default = "c")) |>
     mutate(page = na_if(trimws(page), ""),
-           first_visit = coalesce(first_visit, ""),
-           iso3 = countrycode::countrycode(country, "country.name", "iso3c"))
+           iso3 = countrycode::countrycode(country, "country.name", "iso3c"),
+           iso3 = coalesce(iso3, country))   # e.g. Kosovo has no ISO code
 }
 
 # A world map as plain SVG: no JavaScript, no external services, fast on phones.
@@ -82,12 +81,13 @@ world_map <- function(countries, link_prefix = "", width = 1000, tolerance = 1.2
   cat("```{=html}\n", svg, "\n```\n", sep = "")
 }
 
-# Sections by region: "## Region", optional intro, then the countries.
+# Sections by region, in the order they first appear in countries.csv:
+# "## Region", optional intro, then the countries.
 region_sections <- function(countries, intros_path = here::here("_data/regions.csv")) {
   intros <- if (file.exists(intros_path)) {
     readr::read_csv(intros_path, show_col_types = FALSE)
   } else data.frame(region = character(), intro = character())
-  for (r in sort(unique(countries$region))) {
+  for (r in unique(countries$region)) {   # same order as in countries.csv
     cs <- countries[countries$region == r, ] |> arrange(is.na(page), country)
     cat("\n\n## ", r, "\n\n", sep = "")
     intro <- intros$intro[intros$region == r]
