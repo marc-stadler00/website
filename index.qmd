@@ -18,21 +18,20 @@ listing:
 ---
 
 ::: {.hero}
-<!-- TODO: add a photo: save it as images/marc.jpg and remove the comment marks on the next line -->
-<!-- ![](images/marc.jpg){.hero-photo fig-alt="Marc Aurel Stadler"} -->
+![](images/marc.jpg){.hero-photo fig-alt="Marc Aurel Stadler"}
 
-TODO Two or three sentences in your voice. For example: I'm a political scientist from Zürich and a slow, overland traveller: 83 countries so far, most of them by bus and train. Here I write practical travel guides with real costs, and data stories about politics, mostly Swiss.
+I'm a political scientist from Switzerland and an avid traveler: 83 countries so far, with the goal to visited all 197 countries. Here you can find travel blogs from my trips and data stories on Switzerland and beyond.
 :::
 
 ::: {.section-cards}
 ::: {.section-card}
 ### [Travel →](travel/index.qmd)
-Routes, real costs, visas and border crossings for less-visited places. Overland, on a budget, no tours.
+Routes, real costs, visas and border crossings for countries all around the world
 :::
 
 ::: {.section-card}
 ### [Data stories →](data/index.qmd)
-Political science with data: elections, votes and institutions, mostly Swiss. Interactive charts, code included.
+Data stories from Switzerland and beyond
 :::
 :::
 

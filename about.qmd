@@ -3,23 +3,25 @@ title: "About"
 toc: false
 ---
 
-<!-- TODO: add a photo: save it as images/marc.jpg and remove the comment marks on the next line -->
-<!-- ![](images/marc.jpg){width=260 fig-align="left" fig-alt="Marc Aurel Stadler"} -->
+![](images/marc.jpg){width=260 fig-align="left" fig-alt="Marc Aurel Stadler"}
 
-I'm Marc Aurel Stadler, 26, a political scientist from Zürich. TODO one line on your work or studies.
+I'm Marc Aurel Stadler, a political scientist from Zürich, Switzerland. I'm currently working as a research assistant in the field of security and public opinion research.
+On here I combine some of my personal interests: political science, data stories, traveling and video editing.
+
+The website is still under construction and will continue to grow.
 
 ## Travel
 
-**83 countries** so far, goal: all of them. Overland and by rail wherever possible, hostels, supermarket food, no tours. I'd rather spend three weeks in one country than tick off five.
+**83 countries** so far, with many more to go. I've started traveling on my own at 18 when I spent 8 months around the Caucasus, Iran, India and Southeast Asia. Since then I continue to travel whenever I get some free time from work.
 
-The guides are practical and honest: routes, real costs (I track every franc I spend), border crossings, visas and safety for less-visited places. No sponsored posts, and no recommendations for things I don't use myself.
+On this page you can find travel blogs on trips I have done with practical information for fellow budget travelers and backpackers like my budgets, itineraries and more. I am also working on adding country overviews.
 
-Information goes out of date. Every guide says when I was there and when I last checked the details. If something has changed, please tell me in the comments.
+Information goes out of date. Every guide says when I was there and when I last checked the details.
 
 ## Data stories
 
-TODO Two lines: what you work on, which questions interest you, and that the R code is always included.
+This section is still under construction.
 
 ## Elsewhere
 
-[NomadMania](https://nomadmania.com/) <!-- TODO: your profile --> · [YouTube](https://www.youtube.com/) <!-- TODO --> · [GitHub](https://github.com/) <!-- TODO --> · Email: TODO (your kSuite address)
+[NomadMania](https://nomadmania.com/profile/54469/nm/nm/by/2026/)  · Email: hello@marcaurelstadler.ch
