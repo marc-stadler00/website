@@ -10,54 +10,6 @@
 <atom:link href="https://marcaurelstadler.ch/travel/trips/index.xml" rel="self" type="application/rss+xml"/>
 <description>Overland travel guides with real costs, and data stories about politics, mostly Swiss.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Tue, 08 Dec 2026 23:00:00 GMT</lastBuildDate>
-<item>
-  <title>Example trip report: delete me</title>
-  <link>https://marcaurelstadler.ch/travel/trips/example-trip-report/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="callout callout-style-simple callout-warning">
-<div class="callout-body d-flex">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-body-container">
-<p>This trip was in <strong>TODO Month Year</strong>. It’s a story, not a current guide: prices, visa rules and safety may have changed a lot since.</p>
-</div>
-</div>
-</div>
-<p>TODO Opening: one scene or moment that sums up the trip.</p>
-<section id="the-route" class="level2">
-<h2 class="anchored" data-anchor-id="the-route">The route</h2>
-<p>TODO Where you went, how long, how you got around.</p>
-</section>
-<section id="highlights" class="level2">
-<h2 class="anchored" data-anchor-id="highlights">Highlights</h2>
-<p>TODO 3 to 5 short sections with a photo each.</p>
-</section>
-<section id="what-surprised-me" class="level2">
-<h2 class="anchored" data-anchor-id="what-surprised-me">What surprised me</h2>
-<p>TODO</p>
-</section>
-<section id="what-it-cost-then" class="level2">
-<h2 class="anchored" data-anchor-id="what-it-cost-then">What it cost (then)</h2>
-<p>TODO Rough total and per day, and what changed since if you know.</p>
-</section>
-<section id="would-i-go-back" class="level2">
-<h2 class="anchored" data-anchor-id="would-i-go-back">Would I go back?</h2>
-<p>TODO</p>
-
-
-</section>
-
- ]]></description>
-  <category>Example</category>
-  <category>Trip report</category>
-  <guid>https://marcaurelstadler.ch/travel/trips/example-trip-report/</guid>
-  <pubDate>Tue, 08 Dec 2026 23:00:00 GMT</pubDate>
-</item>
+<lastBuildDate>Thu, 10 Dec 2026 16:35:21 GMT</lastBuildDate>
 </channel>
 </rss>

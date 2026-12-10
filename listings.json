@@ -1,40 +1,22 @@
 [
   {
     "listing": "/travel/trips/index.html",
-    "items": [
-      "/travel/trips/example-trip-report/index.html"
-    ]
-  },
-  {
-    "listing": "/travel/index.html",
-    "items": [
-      "/travel/guides/example-guide/index.html",
-      "/travel/trips/example-trip-report/index.html"
-    ]
-  },
-  {
-    "listing": "/data/index.html",
-    "items": [
-      "/data/example-story/index.html"
-    ]
-  },
-  {
-    "listing": "/index.html",
-    "items": [
-      "/travel/guides/example-guide/index.html",
-      "/data/example-story/index.html"
-    ]
-  },
-  {
-    "listing": "/travel/destinations/uganda/index.html",
-    "items": [
-      "/travel/guides/example-guide/index.html"
-    ]
+    "items": []
   },
   {
     "listing": "/travel/guides/index.html",
-    "items": [
-      "/travel/guides/example-guide/index.html"
-    ]
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": []
+  },
+  {
+    "listing": "/data/index.html",
+    "items": []
+  },
+  {
+    "listing": "/travel/index.html",
+    "items": []
   }
 ]
